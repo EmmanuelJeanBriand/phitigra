@@ -59,9 +59,8 @@ This assumes that SageMath is installed on your system. See http://www.sagemath.
 #### ~Stable version~
 
 ~The _stable_ version is on [pypi](https://pypi.org/project/phitigra/) so it can be installed as follows~
-```
-sage -pip install --upgrade phitigra
-```
+
+~`sage -pip install --upgrade phitigra`~
 
 #### Development version
 
