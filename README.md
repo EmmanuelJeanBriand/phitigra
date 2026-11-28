@@ -45,20 +45,20 @@ With jupyterlab, the `jupyterlab_widgets` package is also required for the widge
 
 ## How to try it?
 
-### On mybinder
+### ~On mybinder~
 
-(Runs online, nothing to install.)  
+~(Runs online, nothing to install.)~  
 
 **Note:** for some unknown reason the link below stopped working.
-Clicking [here](https://mybinder.org/v2/gh/jfraymond/phitigra/master?filepath=demo.ipynb) will open the demo notebook on mybinder in a new tab. Note that this uses the _stable_ version of phitigra (that from the `master` branch), which may differ from the one in the `develop` branch.  
+~Clicking [here](https://mybinder.org/v2/gh/jfraymond/phitigra/master?filepath=demo.ipynb) will open the demo notebook on mybinder in a new tab. Note that this uses the _stable_ version of phitigra (that from the `master` branch), which may differ from the one in the `develop` branch.~  
 
 ### From a standalone SageMath installation
 
 This assumes that SageMath is installed on your system. See http://www.sagemath.org for install instructions.
 
-#### Stable version
+#### ~Stable version~
 
-The _stable_ version is on [pypi](https://pypi.org/project/phitigra/) so it can be installed as follows
+~The _stable_ version is on [pypi](https://pypi.org/project/phitigra/) so it can be installed as follows~
 ```
 sage -pip install --upgrade phitigra
 ```
@@ -67,8 +67,10 @@ sage -pip install --upgrade phitigra
 
 Clone the source from the repository
 ```
-git clone https://github.com/jfraymond/phitigra.git
+git clone https://github.com/EmmanuelJeanBriand/phitigra.git
 ```
+NOTE: original repository is `git clone https://github.com/jfraymond/phitigra.git`, the pull request there receives no answer (the repository does not seem to be maintained). The above repository is with the fixed code. 
+
 
 Install or upgrade with pip:
 ```
