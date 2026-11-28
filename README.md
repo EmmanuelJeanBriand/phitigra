@@ -1,5 +1,7 @@
 # Phitigra
 
+*This is a fork from <https://github.com/jfraymond/phitigra>.*
+
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jfraymond/phitigra/master?filepath=demo.ipynb)
 
 _Phitigra_ is a graph editor widget for [SageMath](www.sagemath.org)
