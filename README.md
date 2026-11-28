@@ -1,6 +1,6 @@
 # Phitigra
 
-*This is a fork from <https://github.com/jfraymond/phitigra>.*
+*This is a fork from <https://github.com/jfraymond/phitigra>. See <https://github.com/jfraymond/phitigra/pull/4>*
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jfraymond/phitigra/master?filepath=demo.ipynb)
 
